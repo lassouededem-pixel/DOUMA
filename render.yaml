@@ -1,0 +1,24 @@
+# Render Blueprint. Values are set in the Render dashboard (sync: false), never here.
+# PORT is set by Render automatically.
+services:
+  - type: web
+    name: invoice-pay
+    runtime: node
+    region: frankfurt
+    plan: starter # a paid plan does not sleep, so Konnect's webhook is answered quickly
+    buildCommand: npm ci --omit=dev
+    startCommand: node server.js
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PAYMENT_MODE
+        sync: false
+      - key: STRIPE_SECRET_KEY
+        sync: false
+      - key: STRIPE_PUBLISHABLE_KEY
+        sync: false
+      - key: STRIPE_WEBHOOK_SECRET
+        sync: false
+      - key: BASE_URL
+        sync: false

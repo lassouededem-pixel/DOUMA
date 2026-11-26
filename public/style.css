@@ -1,0 +1,117 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0 auto;
+  max-width: 480px;
+  padding: 24px 20px 40px;
+  background: #fff;
+  color: #1a1a1a;
+  font: 16px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.brand { margin: 0 0 24px; color: #6b6b6b; font-size: 14px; }
+h1 { margin: 0 0 6px; font-size: 20px; }
+p { margin: 0 0 16px; }
+.note { color: #6b6b6b; font-size: 14px; }
+.center { text-align: center; }
+
+/* Summary card */
+.summary-card {
+  margin: 16px 0 20px;
+  padding: 16px;
+  border: 2px solid #4461f2;
+  border-radius: 10px;
+  background: #f3f5ff;
+}
+.summary-card p { margin: 0; }
+.label { font-weight: 700; font-size: 16px; }
+.sub { color: #6b6b6b; font-size: 14px; margin-top: 4px; }
+.amounts { margin-top: 10px; }
+.row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.row span:last-child { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.row.label { margin-top: 6px; }
+
+/* Section titles */
+.section-title { margin: 28px 0 10px; font-size: 18px; font-weight: 700; }
+
+/* Bank details */
+.bank {
+  margin-bottom: 12px;
+  padding: 14px 16px;
+  border: 1px solid #d1d1d6;
+  border-radius: 10px;
+}
+.bank h3 { margin: 0 0 8px; font-size: 15px; }
+.bank dl { margin: 0; }
+.bank-row { padding: 6px 0; }
+.bank-row + .bank-row { border-top: 1px solid #ececf0; }
+.bank-row dt { color: #6b6b6b; font-size: 13px; }
+.bank-row dd { margin: 2px 0 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+.mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 15px; word-break: break-all; user-select: all; }
+
+.copy {
+  padding: 6px 10px;
+  border: 1px solid #d1d1d6;
+  border-radius: 10px;
+  background: #fff;
+  color: #2a46e8;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.copy[hidden] { display: none; }
+.copy:hover { border-color: #4461f2; }
+
+/* Billing form (card mode) */
+.field { display: block; margin-bottom: 12px; }
+.field input, .field select {
+  width: 100%;
+  padding: 16px;
+  border: 1px solid #d1d1d6;
+  border-radius: 10px;
+  background: #fff;
+  color: #1a1a1a;
+  font: inherit;
+  font-size: 16px;
+}
+.field input::placeholder { color: #8e8e93; }
+.field input:focus, .field select:focus { border-color: #4461f2; outline: none; }
+.field select:required:invalid { color: #8e8e93; } /* grey until a country is chosen */
+.row-2 { display: flex; gap: 12px; }
+.row-2 .field { flex: 1; }
+
+/* Stripe Payment Element mount point */
+#payment-element {
+  min-height: 48px;
+  padding: 4px 0;
+}
+.field-error { color: #c0392b; font-size: 14px; margin: 4px 0 0; min-height: 1em; }
+.field-error:empty { margin: 0; }
+
+/* Total and main button */
+.total-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin: 28px 0 16px; }
+.total-row span { color: #6b6b6b; font-size: 15px; }
+.total-row strong { font-size: 22px; font-weight: 700; white-space: nowrap; }
+
+form { margin: 0 0 12px; }
+.pay-button {
+  width: 100%;
+  padding: 18px;
+  border: none;
+  border-radius: 10px;
+  background: #2a46e8;
+  color: #fff;
+  font: inherit;
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.pay-button:active { opacity: .9; }
+.pay-button.secondary { background: #fff; color: #1a1a1a; border: 1px solid #d1d1d6; }
+
+button:focus-visible { outline: 3px solid #a9b7fa; outline-offset: 2px; }
+.link { color: #2a46e8; font-size: 14px; }
+
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

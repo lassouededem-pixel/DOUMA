@@ -1,0 +1,3 @@
+{"time":"2026-11-23T21:39:55.138Z","intentId":"pi_mock2a6af2f93799c3ca0ee5","result":"paid","status":"succeeded","amount":90000000,"currency":"usd","orderId":"FC26963-1795469995132"}
+{"time":"2026-11-26T19:05:43.391Z","intentId":"pi_mock0d6fcbcb3edf24aa7753","result":"paid","status":"succeeded","amount":9000000,"currency":"usd","orderId":"FC26963-1795719943388"}
+{"time":"2026-11-26T19:05:50.186Z","intentId":"pi_mock49dee9c9300a6669db51","result":"not_paid","status":"canceled","amount":9000000,"currency":"usd","orderId":"FC26963-1795719950183"}

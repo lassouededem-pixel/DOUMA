@@ -1,0 +1,28 @@
+{
+  "name": "invoice-pay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Single-invoice payment page with Konnect",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "qr": "node scripts/qr.js",
+    "stamp": "node scripts/stamp.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0",
+    "stripe": "^23.2.0"
+  },
+  "devDependencies": {
+    "pdf-lib": "^1.17.1",
+    "qrcode": "^1.5.4",
+    "supertest": "^7.3.2"
+  }
+}
