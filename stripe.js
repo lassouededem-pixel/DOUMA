@@ -17,7 +17,9 @@ function realStripe({ secretKey, webhookSecret }) {
         currency,
         description,
         metadata: { orderId },
-        payment_method_types: ["card"],
+        // Dynamic payment methods, managed in the Stripe Dashboard. allow_redirects:"never"
+        // keeps only methods that complete on the page (card, wallets) — no redirect flow.
+        automatic_payment_methods: { enabled: true, allow_redirects: "never" },
       });
       return { intentId: intent.id, clientSecret: intent.client_secret };
     },
